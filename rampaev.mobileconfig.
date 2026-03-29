@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadCertificateFileName</key>
+            <string>mitmproxy.pem</string>
+            <key>PayloadContent</key>
+            <data>
+            MIIDNTCCAh2gAwIBAgIUDjoWyKL1Tkhb4+FYIcau7XrVFQYwDQYJKoZIhvcNAQELBQAwKDESMBAGA1UEAwwJbWl0bXByb3h5MRIwEAYDVQQKDAltaXRtcHJveHkwHhcNMjYwMzI1MTQ1NzEyWhcNMzYwMzI0MTQ1NzEyWjAoMRIwEAYDVQQDDAltaXRtcHJveHkxEjAQBgNVBAoMCW1pdG1wcm94eTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAK/9Fo5maPpyKIhaHvcsE5jGuXzg0KW4Oybn4s1deP7Y5i8+J7Txb9Ya0vyaNT8H2NG63bN40pMMkMgQp1AM2jPtSUpCOwhccPfGKDrXzw/baM2W4p5pTyNdZ172+T//H+m8z1kuH5g/7XHnVSlzSaNI1zoItZs6fcJRIlO3u+cZmS6yME2y/oZaBnLbPGOZij1TNbiLtt+5ZNA86AUD1vkxer33kFtWOZdX2xQjUyM9GMgeCn13vGi0noSfhR/bvubJP4E4xdd1IQNFgs5bd9eF1aUD+eo5Ir+av5p6KZ5mtHqj0mrUBhHh2Ame34g4ZzkJvH11OH97wR0DvNYb/qECAwEAAaNXMFUwDwYDVR0TAQH/BAUwAwEB/zATBgNVHSUEDDAKBggrBgEFBQcDATAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFBLoC7c1o1+tqvNNdAYmqFtaHvHgMA0GCSqGSIb3DQEBCwUAA4IBAQCMkY8HTIqrn9Jchn75yCyDCdZrpaitwr2633cSr5L6H0fzndpFZfFYY64pQvENtLk3B17CkqjSay+maAy3Wm7gFQ/Nu32yTJhMjaDEJbNPzuCxpVOUYHTMNHT2+p/uUUiRH1dA7aP1LRwKTKOvnfljGg0evSCwDfWurrTjFwG5d7Bu/6uujuOhgzK642oXkyZuRbkAVNXSDHXr5lLLNmKhk1WW6VNWSscpgJgXIkPCsoTpO/8zR7T3t8IfxZkdssS1V/TAluwv4tWzDK1Gmksr/GCyoPbIFunHznQLnC/G9Wycoz0nFynru+vlDI0lmRse5moDjNDp+TGkjUHIJUfo
+            </data>
+            <key>PayloadDisplayName</key>
+            <string>rampaev certificate</string>
+            <key>PayloadIdentifier</key>
+            <string>com.rampaev.security.root</string>
+            <key>PayloadType</key>
+            <string>com.apple.security.root</string>
+            <key>PayloadUUID</key>
+            <string>7B9A3D2E-1234-4A5B-9C8D-0F1E2A3B4C5D</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+    <key>PayloadDisplayName</key>
+    <string>rampaev FF Config</string>
+    <key>PayloadIdentifier</key>
+    <string>com.rampaev.mitm.profile</string>
+    <key>PayloadOrganization</key>
+    <string>rampaev</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>E9C1D2A3-B4C5-D6E7-F8A9-0B1C2D3E4F5A</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
